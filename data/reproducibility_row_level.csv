@@ -1,0 +1,13 @@
+config,algo,n_label_diff,max_abs_prob_diff
+A,LR,0,0.0001
+A,DT,0,0.0
+A,RF,0,0.0
+B,LR,0,0.0001
+B,DT,0,0.0
+B,RF,0,0.0
+C-NoPV,LR,0,0.004
+C-NoPV,DT,0,0.0
+C-NoPV,RF,0,0.0
+C,LR,0,0.0038
+C,DT,0,0.0
+C,RF,0,0.0

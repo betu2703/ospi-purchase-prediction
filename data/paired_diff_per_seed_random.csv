@@ -1,0 +1,46 @@
+effect,metric,algo,mean_diff,sd_diff,seeds_better,n,seeds_both_above_allpos
+PageValues added to B-No PageValues,AP,DT,0.374,0.016,5,5,
+PageValues added to B-No PageValues,AP,LR,0.354,0.013,5,5,
+PageValues added to B-No PageValues,AP,RF,0.415,0.018,5,5,
+PageValues added to B-No PageValues,ROC,DT,0.147,0.014,5,5,
+PageValues added to B-No PageValues,ROC,LR,0.161,0.006,5,5,
+PageValues added to B-No PageValues,ROC,RF,0.161,0.007,5,5,
+PageValues added to B-No PageValues,F1_cv,DT,0.284,0.01,5,5,5.0
+PageValues added to B-No PageValues,F1_cv,LR,0.27,0.01,5,5,5.0
+PageValues added to B-No PageValues,F1_cv,RF,0.266,0.014,5,5,5.0
+PageValues added to C-No PageValues,AP,DT,0.33,0.022,5,5,
+PageValues added to C-No PageValues,AP,LR,0.325,0.009,5,5,
+PageValues added to C-No PageValues,AP,RF,0.364,0.017,5,5,
+PageValues added to C-No PageValues,ROC,DT,0.128,0.012,5,5,
+PageValues added to C-No PageValues,ROC,LR,0.161,0.011,5,5,
+PageValues added to C-No PageValues,ROC,RF,0.145,0.009,5,5,
+PageValues added to C-No PageValues,F1_cv,DT,0.281,0.011,5,5,5.0
+PageValues added to C-No PageValues,F1_cv,LR,0.249,0.009,5,5,5.0
+PageValues added to C-No PageValues,F1_cv,RF,0.259,0.008,5,5,5.0
+BounceRates + ExitRates (B-No PageValues vs A),AP,DT,0.036,0.008,5,5,
+BounceRates + ExitRates (B-No PageValues vs A),AP,LR,0.036,0.004,5,5,
+BounceRates + ExitRates (B-No PageValues vs A),AP,RF,0.049,0.006,5,5,
+BounceRates + ExitRates (B-No PageValues vs A),ROC,DT,0.039,0.013,5,5,
+BounceRates + ExitRates (B-No PageValues vs A),ROC,LR,0.048,0.006,5,5,
+BounceRates + ExitRates (B-No PageValues vs A),ROC,RF,0.049,0.004,5,5,
+BounceRates + ExitRates (B-No PageValues vs A),F1_cv,DT,0.028,0.016,5,5,5.0
+BounceRates + ExitRates (B-No PageValues vs A),F1_cv,LR,0.039,0.006,5,5,5.0
+BounceRates + ExitRates (B-No PageValues vs A),F1_cv,RF,0.049,0.009,5,5,5.0
+Visitor Context without PageValues (C-No PageValues vs B-No PageValues),AP,DT,0.049,0.009,5,5,
+Visitor Context without PageValues (C-No PageValues vs B-No PageValues),AP,LR,0.04,0.023,5,5,
+Visitor Context without PageValues (C-No PageValues vs B-No PageValues),AP,RF,0.068,0.009,5,5,
+Visitor Context without PageValues (C-No PageValues vs B-No PageValues),ROC,DT,0.02,0.015,5,5,
+Visitor Context without PageValues (C-No PageValues vs B-No PageValues),ROC,LR,0.023,0.012,5,5,
+Visitor Context without PageValues (C-No PageValues vs B-No PageValues),ROC,RF,0.034,0.004,5,5,
+Visitor Context without PageValues (C-No PageValues vs B-No PageValues),F1_cv,DT,0.003,0.013,3,5,5.0
+Visitor Context without PageValues (C-No PageValues vs B-No PageValues),F1_cv,LR,0.019,0.012,5,5,5.0
+Visitor Context without PageValues (C-No PageValues vs B-No PageValues),F1_cv,RF,0.022,0.015,5,5,5.0
+Visitor Context with PageValues (C vs B),AP,DT,0.006,0.006,4,5,
+Visitor Context with PageValues (C vs B),AP,LR,0.011,0.004,5,5,
+Visitor Context with PageValues (C vs B),AP,RF,0.017,0.003,5,5,
+Visitor Context with PageValues (C vs B),ROC,DT,0.001,0.003,4,5,
+Visitor Context with PageValues (C vs B),ROC,LR,0.023,0.005,5,5,
+Visitor Context with PageValues (C vs B),ROC,RF,0.019,0.001,5,5,
+Visitor Context with PageValues (C vs B),F1_cv,DT,0.0,0.003,3,5,5.0
+Visitor Context with PageValues (C vs B),F1_cv,LR,-0.002,0.006,2,5,5.0
+Visitor Context with PageValues (C vs B),F1_cv,RF,0.015,0.006,5,5,5.0

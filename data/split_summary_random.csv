@@ -1,0 +1,6 @@
+seed,split,n_train,n_test,buyers_train,buyers_test,buyer_rate_test,F1_allpos
+42,random,8631,3699,1336,572,0.1546,0.2679
+1,random,8631,3699,1336,572,0.1546,0.2679
+2,random,8631,3699,1336,572,0.1546,0.2679
+3,random,8631,3699,1336,572,0.1546,0.2679
+4,random,8631,3699,1336,572,0.1546,0.2679
