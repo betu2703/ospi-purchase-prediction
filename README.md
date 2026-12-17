@@ -3,6 +3,13 @@
 Experiments on the UCI Online Shoppers Purchasing Intention dataset: 5 feature configurations x 3 models x 5 seeds,
 with two ways of splitting the data (random and grouped by identical feature vectors).
 
+## 0. Quick start
+
+1. Install the environment: `python -m pip install -r requirements.txt` (Python 3.12; versions recorded in `data/run_info_*.json`).
+2. Verify the installation: `python scripts/run_all.py --data-dir data --mode check`.
+3. Run the experiments and summaries in the order of section 5. Scripts write into the folder given by `--data-dir`; copy `data/` to a new folder first to keep the shipped results unchanged.
+4. Full step-by-step instructions are given in the installation guide delivered with the package.
+
 ## 1. Layout
 
 |Folder|Content|

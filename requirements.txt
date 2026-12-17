@@ -1,0 +1,5 @@
+# Environment recorded in data/run_info_*.json (Python 3.12.12, conda-forge, Windows 64-bit)
+Orange3==3.40.0
+scikit-learn==1.5.2
+numpy==2.1.3
+pandas==2.2.3
